@@ -1,0 +1,25 @@
+PLOC - Rei da Pipoca App
+========================
+
+VERSÃO: 2.7
+DATA: 01/10/2025 - 23:00
+
+NOVIDADES v2.7:
+- Sistema de Aprovação de Solicitações
+- Aba "Pedidos" para o Mestre
+- Aprovar/Rejeitar/Excluir solicitações
+- Lista de vendedores com contador
+- Desconto apenas após aprovação
+
+VERSÕES ANTERIORES:
+v2.6 - Unidades Personalizadas + Desconto Automático
+v2.5 - Vendas Rápidas + Contagem
+v2.4 - Correções e melhorias
+v2.3 - PWA otimizado
+v2.2 - Sistema de estoque
+v2.1 - Dashboard melhorado
+v2.0 - Lançamento inicial
+
+Deploy: Netlify
+Backend: Convex
+Frontend: React + TypeScript + Vite

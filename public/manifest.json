@@ -1,0 +1,30 @@
+{
+  "name": "PLOC - Sistema de Vendas",
+  "short_name": "PLOC",
+  "description": "Sistema de gestão de vendas PLOC",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E31E24",
+  "theme_color": "#E31E24",
+  "icons": [
+    {
+      "src": "/ploc-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ploc-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/ploc-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
